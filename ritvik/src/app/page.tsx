@@ -18,6 +18,7 @@ import {
   LogTriageDemo, EyeGazeDemo, ProvisionRaceDemo, PrinterDemo,
   HealthLoopDemo, PoseDanceDemo, ViolinDemo, IronmanTracker,
 } from '@/components/demos'
+import { GitHubContributions } from '@/components/github-contributions'
 
 // ─── Nav sections ─────────────────────────────────────────────────────────────
 const NAV = [
@@ -266,12 +267,11 @@ function Hero() {
           <RotatingIdentity />
 
           <p className="text-base sm:text-lg max-w-xl leading-relaxed mb-9" style={{ color: C.label2 }}>
-            Tinkering with technology since I was 12 — now building and scaling AI systems for global aviation at{' '}
-            <span className="font-bold" style={{ color: C.ink }}>SITA</span>, where I architect and build, with a 5-person team, the agentic
-            platforms ~2,000 developers use, and own AI across the Passenger portfolio, and{' '}
+            Tinkering with technology since I was 12. Now I build and scale AI systems for global aviation at{' '}
+            <span className="font-bold" style={{ color: C.ink }}>SITA</span>, where I architect, with a 5-person team, the agentic
+            platforms ~2,000 developers use and own AI across the Passenger portfolio. After hours, I build{' '}
             <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer"
-              className="font-bold hover:underline" style={{ color: C.forest }}>FasterFoods</a>
-            {' '}after hours. I love collaborating, big ideas, and shipping products that matter — scroll down and you can{' '}
+              className="font-bold hover:underline" style={{ color: C.forest }}>FasterFoods</a>. I love collaborating, big ideas, and shipping products that matter — scroll down and you can{' '}
             <span className="font-bold" style={{ color: C.ink }}>play with little working demos</span>{' '}
             of almost everything I&apos;ve built.
           </p>
@@ -292,20 +292,19 @@ function Hero() {
           </div>
         </div>
 
-        <div className="relative shrink-0 rounded-full overflow-hidden"
-          style={{
-            width: 'clamp(16rem, 30vw, 26rem)',
-            height: 'clamp(16rem, 30vw, 26rem)',
-          }}>
-          <Image
-            src="/Rectangle.png"
-            alt="Ritvik Joshi"
-            fill
-            sizes="(min-width: 1024px) 26rem, 16rem"
-            className="object-cover"
-            style={{ objectPosition: '50% 20%' }}
-            priority
-          />
+        <div className="shrink-0 flex flex-col items-center gap-5" style={{ width: 'clamp(16rem, 30vw, 26rem)' }}>
+          <div className="relative w-full rounded-full overflow-hidden" style={{ aspectRatio: '1 / 1' }}>
+            <Image
+              src="/Rectangle.png"
+              alt="Ritvik Joshi"
+              fill
+              sizes="(min-width: 1024px) 26rem, 16rem"
+              className="object-cover"
+              style={{ objectPosition: '50% 20%' }}
+              priority
+            />
+          </div>
+          <GitHubContributions />
         </div>
       </div>
 
@@ -383,7 +382,7 @@ const experiences: Experience[] = [
       {
         title: 'Software Engineer, Agentic Team',
         subtitle: 'Internal title: AI Transverse Tech Owner, Passenger Portfolio',
-        period: "Sept '26 — Present",
+        period: "Sept '26 – Present",
         highlight: 'Architect & primary builder · Log Triaging System, Agentic Toolkit, autonomous SDLC harness',
         responsibilities: [
           'Log Triaging System: autonomous incident remediation for L3 support. It relays logs from airport environments, works out what failed, writes a fix and opens a PR. Live across ~3M devices at ~90% of SITA-served airports, cutting resolution time from weeks to minutes. 1,000s of PRs opened, all checked adversarially by other agents and then reviewed by humans.',
@@ -396,7 +395,7 @@ const experiences: Experience[] = [
       },
       {
         title: 'Associate Software Engineer, Passenger Portfolio',
-        period: "Aug '23 — Sept '26",
+        period: "Aug '23 – Sept '26",
         highlight: '🏆 2025 CSKO Euro Geo Award — Best Transformation & Innovation Deal',
         responsibilities: [
           'Built the natural-language rule engine (Angular, .NET) for SITA\'s white-label airline agent app (check-in, boarding, baggage). The app won the 2025 CSKO Euro Geo Award for Best Transformation & Innovation Deal.',
@@ -411,7 +410,7 @@ const experiences: Experience[] = [
       },
       {
         title: 'Graduate Software Engineer',
-        period: "Sept '22 — Aug '23",
+        period: "Sept '22 – Aug '23",
         responsibilities: [
           'Designed and built a full-stack product-component repository holding SBOM information for SITA products, enabling post-deployment risk minimisation. C# API, SQL database, React front end with Azure AD auth, fully documented.',
         ],
@@ -430,7 +429,7 @@ const experiences: Experience[] = [
     roles: [
       {
         title: 'Machine Learning Engineering Intern',
-        period: "May '22 — Aug '22",
+        period: "May '22 – Aug '22",
         responsibilities: [
           'Developed a deep learning model to predict eye gaze from infrared cameras for automotive safety — TensorFlow, OpenCV, WandB.',
           'Built the visual data collection and storage pipeline in Python.',
@@ -450,11 +449,11 @@ const experiences: Experience[] = [
     roles: [
       {
         title: 'Project Engineer, Chief Technology Office',
-        period: "Sept '20 — Aug '21",
+        period: "Sept '20 – Aug '21",
         responsibilities: [
           'Built a Node.js application that acquires and sets up AWS environments — cutting setup time by 99%, from 2 days to 10 minutes.',
           'Built a full-stack blockchain banking application with Angular, Node.js, and Hyperledger Fabric.',
-          'Also worked with AWS APIs (Boto), Ansible, MongoDB, Docker and Kubernetes (AKS).',
+          'Also worked with AWS APIs (Boto), Ansible, MongoDB, Docker and Kubernetes.',
         ],
         skills: ['Node.js', 'AWS', 'Boto', 'Angular', 'Hyperledger Fabric', 'MongoDB', 'Ansible', 'Docker', 'Kubernetes'],
       },
@@ -471,11 +470,12 @@ const experiences: Experience[] = [
     roles: [
       {
         title: 'Summer Intern, R&D',
-        period: "May '19 — July '19",
+        period: "May '19 – July '19",
         responsibilities: [
           'Built a Flutter iOS/Android app to connect to and control 3D printers.',
+          'Wrote a Python tool that slices STL models too big for a printer\'s build plate into printable parts, cutting each seam as a dovetail joint so the pieces lock back together into one strong, full-size print.',
         ],
-        skills: ['Flutter', 'Dart', 'Python'],
+        skills: ['Flutter', 'Dart', 'Python', 'STL / 3D geometry'],
       },
     ],
   },
@@ -636,7 +636,7 @@ function FasterFoodsSection() {
                 <div className="flex-1 min-w-[200px]">
                   <h3 className="font-display text-xl font-extrabold" style={{ color: C.label }}>The Health Loop</h3>
                   <p className="text-sm font-bold" style={{ color: C.forest }}>
-                    Built with Claude Code · in beta with 30+ users · iOS, Android & web
+                    In beta with 30+ users · iOS, Android & web
                   </p>
                 </div>
                 <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
@@ -670,12 +670,11 @@ function FasterFoodsSection() {
                   <p>
                     AI shopping lists, receipt OCR into pantry tracking, food logging (database, barcode or AI estimate),
                     family meal-splitting, workout logging, custom health metrics, an AI gameplan chat built by a
-                    multi-agent research pipeline, and a recommendation engine. Built end to end with{' '}
-                    <span className="font-bold" style={{ color: C.label }}>Claude Code</span>.
+                    multi-agent research pipeline, and a recommendation engine.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-1.5 mt-4">
-                  {['Claude Code', 'Go', 'Python', 'React', 'Node.js', 'Swift', 'PostgreSQL', 'Docker', 'NGINX', 'Recommendation models', 'Multi-agent AI', 'OCR', 'Barcode scanning', 'Apple Health', 'Google Fit'].map(t =>
+                  {['Go', 'Python', 'React', 'Node.js', 'Swift', 'PostgreSQL', 'Docker', 'NGINX', 'Recommendation models', 'Multi-agent AI', 'OCR', 'Barcode scanning', 'Apple Health', 'Google Fit'].map(t =>
                     <Chip key={t} label={t} />)}
                 </div>
                 <a href="https://pypi.org/project/fasterfoodsstack/" target="_blank" rel="noopener noreferrer"
@@ -698,9 +697,6 @@ function FasterFoodsSection() {
                 </div>
                 <div className="flex-1 min-w-[200px]">
                   <h3 className="font-display text-xl font-extrabold" style={{ color: C.label }}>FasterFoods for Restaurants</h3>
-                  <p className="text-sm font-bold" style={{ color: C.forest }}>
-                    Written end to end by autonomous agents (Hermes Agent, Nous Research)
-                  </p>
                 </div>
                 <a href="https://restaurant.fasterfoods.co.uk/welcome" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                   <Store size={13} /> restaurant.fasterfoods.co.uk <ExternalLink size={11} />
@@ -746,7 +742,7 @@ function ProjectsSection() {
               </div>
               <p className="text-sm leading-relaxed mb-4" style={{ color: C.label2 }}>
                 Native iPhone app for rhythm training and beat alignment, combining real-time audio
-                signal processing with on-device computer vision. SwiftUI, live on the App Store.
+                signal processing with on-device computer vision, built in SwiftUI.
               </p>
               <PoseDanceDemo />
               <div className="flex flex-wrap gap-1.5 mt-4 mb-4">
@@ -1055,7 +1051,7 @@ function SkillsSection() {
   return (
     <section id="skills" className="py-20 px-5 sm:px-8">
       <div className="max-w-4xl mx-auto">
-        <SectionLabel index="06" eyebrow="Expertise" heading="Tech Stack" />
+        <SectionLabel index="06" eyebrow="Expertise" heading="Skills" />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {skillCategories.map((cat, i) => (
             <Reveal key={cat.name} delay={i * 60}>
