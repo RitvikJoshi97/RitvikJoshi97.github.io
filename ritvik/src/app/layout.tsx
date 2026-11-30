@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import { Bricolage_Grotesque, DM_Sans, Dancing_Script } from 'next/font/google';
 import "./globals.css";
 import "./custom.css";
@@ -46,6 +47,10 @@ export default function RootLayout({
         className={`${marvin.variable} ${bricolage.variable} ${dmSans.variable} ${dancing.variable} antialiased`}
       >
         {children}
+        {/* GoatCounter: cookieless visit + click counts (rjoshi.goatcounter.com).
+            Links tagged data-goatcounter-click show up as events. Ignores localhost. */}
+        <Script data-goatcounter="https://rjoshi.goatcounter.com/count"
+          src="https://gc.zgo.at/count.js" strategy="afterInteractive" />
       </body>
     </html>
   );

@@ -72,7 +72,7 @@ export function GitHubContributions() {
   const cell = 10, gap = 2, step = cell + gap
 
   return (
-    <a href={`https://github.com/${USER}`} target="_blank" rel="noopener noreferrer"
+    <a data-goatcounter-click="github-contributions-card" href={`https://github.com/${USER}`} target="_blank" rel="noopener noreferrer"
       className="block w-full rounded-2xl p-4 transition-transform hover:-translate-y-0.5"
       style={{ background: C.surface, border: `1.5px solid ${C.sep}` }}
       aria-label={data ? `${data.total} GitHub contributions in the last year` : 'GitHub contributions'}>

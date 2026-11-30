@@ -272,23 +272,23 @@ function Hero() {
             Tinkering with technology since I was 12. Now I build and scale AI systems for global aviation at{' '}
             <span className="font-bold" style={{ color: C.ink }}>SITA</span>, where I architect, with a 5-person team, the agentic
             platforms ~2,000 developers use and own AI across the Passenger portfolio. After hours, I build{' '}
-            <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer"
+            <a data-goatcounter-click="fasterfoods-hero-text" href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer"
               className="font-bold hover:underline" style={{ color: C.forest }}>FasterFoods</a>. I love collaborating, big ideas, and shipping products that matter — scroll down and you can{' '}
             <span className="font-bold" style={{ color: C.ink }}>play with little working demos</span>{' '}
             of almost everything I&apos;ve built.
           </p>
 
           <div className="flex flex-wrap gap-3">
-            <a href="https://linkedin.com/in/ritvik-joshi-327508ba" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <a data-goatcounter-click="linkedin-hero" href="https://linkedin.com/in/ritvik-joshi-327508ba" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
               <Linkedin size={15} /> LinkedIn
             </a>
-            <a href="https://github.com/RitvikJoshi97" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+            <a data-goatcounter-click="github-hero" href="https://github.com/RitvikJoshi97" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
               <Github size={15} /> GitHub
             </a>
-            <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+            <a data-goatcounter-click="fasterfoods-hero" href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
               <UtensilsCrossed size={15} /> FasterFoods
             </a>
-            <a href="mailto:ritvikjoshi97@gmail.com" className="btn btn-ghost">
+            <a data-goatcounter-click="email-hero" href="mailto:ritvikjoshi97@gmail.com" className="btn btn-ghost">
               <Mail size={15} /> Email
             </a>
           </div>
@@ -573,7 +573,7 @@ function ExpCard({ exp, delay }: { exp: Experience; delay: number }) {
 
           <div className="flex flex-wrap items-center gap-4 mt-5">
             {exp.demo && (
-              <button onClick={() => setDemoOpen(!demoOpen)}
+              <button data-goatcounter-click={`demo-${exp.monogram.toLowerCase()}`} onClick={() => setDemoOpen(!demoOpen)}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition-all hover:opacity-85"
                 style={{ background: demoOpen ? C.forest : C.forestBg, color: demoOpen ? '#fff' : C.forest }}>
                 <Sparkles size={12} />
@@ -649,7 +649,7 @@ function FasterFoodsSection() {
                     In beta with 30+ users · iOS, Android & web
                   </p>
                 </div>
-                <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                <a data-goatcounter-click="fasterfoods-site" href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                   <UtensilsCrossed size={13} /> fasterfoods.co.uk <ExternalLink size={11} />
                 </a>
               </div>
@@ -687,7 +687,7 @@ function FasterFoodsSection() {
                   {['Go', 'Python', 'React', 'Node.js', 'Swift', 'PostgreSQL', 'Docker', 'NGINX', 'Recommendation models', 'Multi-agent AI', 'OCR', 'Barcode scanning', 'Apple Health', 'Google Fit'].map(t =>
                     <Chip key={t} label={t} />)}
                 </div>
-                <a href="https://pypi.org/project/fasterfoodsstack/" target="_blank" rel="noopener noreferrer"
+                <a data-goatcounter-click="fasterfoods-pypi" href="https://pypi.org/project/fasterfoodsstack/" target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 mt-5 text-xs font-bold hover:opacity-70 transition-opacity"
                   style={{ color: C.forest }}>
                   <Package size={13} /> pip install fasterfoodsstack <ArrowUpRight size={11} />
@@ -708,7 +708,7 @@ function FasterFoodsSection() {
                 <div className="flex-1 min-w-[200px]">
                   <h3 className="font-display text-xl font-extrabold" style={{ color: C.label }}>FasterFoods for Restaurants</h3>
                 </div>
-                <a href="https://restaurant.fasterfoods.co.uk/welcome" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                <a data-goatcounter-click="fasterfoods-restaurants" href="https://restaurant.fasterfoods.co.uk/welcome" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                   <Store size={13} /> restaurant.fasterfoods.co.uk <ExternalLink size={11} />
                 </a>
               </div>
@@ -758,7 +758,7 @@ function ProjectsSection() {
               <div className="flex flex-wrap gap-1.5 mt-4 mb-4">
                 {['Swift', 'SwiftUI', 'Core Audio', 'DSP', 'Apple Vision', 'On-device CV'].map(t => <Chip key={t} label={t} />)}
               </div>
-              <a href="https://apps.apple.com/gb/app/dance-helper/id6746422377" target="_blank" rel="noopener noreferrer"
+              <a data-goatcounter-click="dance-helper-appstore" href="https://apps.apple.com/gb/app/dance-helper/id6746422377" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs font-bold hover:opacity-70 transition-opacity"
                 style={{ color: C.forest }}>
                 <FaApple size={13} /> App Store <ArrowUpRight size={11} />
@@ -845,12 +845,12 @@ function ProjectsSection() {
                   {['Go', 'Wails', 'React', 'TypeScript', 'MCP', 'GitHub Actions'].map(t => <Chip key={t} label={t} />)}
                 </div>
                 <div className="flex flex-wrap gap-4 mt-auto">
-                  <a href="https://github.com/RitvikJoshi97/Tinier-Todo" target="_blank" rel="noopener noreferrer"
+                  <a data-goatcounter-click="tinier-todo-source" href="https://github.com/RitvikJoshi97/Tinier-Todo" target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold hover:opacity-70 transition-opacity"
                     style={{ color: C.forest }}>
                     <Github size={13} /> Source <ArrowUpRight size={11} />
                   </a>
-                  <a href="https://github.com/RitvikJoshi97/Tinier-Todo/releases/latest" target="_blank" rel="noopener noreferrer"
+                  <a data-goatcounter-click="tinier-todo-download" href="https://github.com/RitvikJoshi97/Tinier-Todo/releases/latest" target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold hover:opacity-70 transition-opacity"
                     style={{ color: C.forest }}>
                     <Download size={13} /> Download <ArrowUpRight size={11} />
@@ -885,12 +885,12 @@ function ProjectsSection() {
                   {['Python', 'pygame', 'PyInstaller', 'GitHub Actions'].map(t => <Chip key={t} label={t} />)}
                 </div>
                 <div className="flex flex-wrap gap-4 mt-auto">
-                  <a href="https://github.com/RitvikJoshi97/robbin-the-rich" target="_blank" rel="noopener noreferrer"
+                  <a data-goatcounter-click="robbin-source" href="https://github.com/RitvikJoshi97/robbin-the-rich" target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold hover:opacity-70 transition-opacity"
                     style={{ color: C.forest }}>
                     <Github size={13} /> Source <ArrowUpRight size={11} />
                   </a>
-                  <a href="https://github.com/RitvikJoshi97/robbin-the-rich/releases/latest" target="_blank" rel="noopener noreferrer"
+                  <a data-goatcounter-click="robbin-download" href="https://github.com/RitvikJoshi97/robbin-the-rich/releases/latest" target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold hover:opacity-70 transition-opacity"
                     style={{ color: C.forest }}>
                     <Download size={13} /> Download <ArrowUpRight size={11} />
@@ -964,7 +964,7 @@ function SportSection() {
                   Still playing every week in London. If you fancy a match — singles, doubles, or a
                   kickabout — I will absolutely take you up on it.
                 </p>
-                <a href="mailto:ritvikjoshi97@gmail.com?subject=Let's%20play!" className="btn btn-primary">
+                <a data-goatcounter-click="email-sport-session" href="mailto:ritvikjoshi97@gmail.com?subject=Let's%20play!" className="btn btn-primary">
                   <HeartHandshake size={14} /> Set up a session
                 </a>
               </Card>
@@ -1030,7 +1030,7 @@ function BeyondSection() {
                 <p className="text-sm leading-relaxed" style={{ color: C.label2 }}>
                   Sketches and the odd painting. Different muscle to engineering — same urge to make things.
                 </p>
-                <a href="https://www.instagram.com/art_by_rit.joshi/" target="_blank" rel="noopener noreferrer"
+                <a data-goatcounter-click="instagram-art" href="https://www.instagram.com/art_by_rit.joshi/" target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 mt-3 text-xs font-bold hover:opacity-70 transition-opacity"
                   style={{ color: C.forest }}>
                   <Instagram size={13} /> @art_by_rit.joshi <ArrowUpRight size={11} />
@@ -1211,14 +1211,14 @@ function ContactSection() {
               Whichever it is, my inbox is open.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
-              <a href="mailto:ritvikjoshi97@gmail.com" className="btn btn-invert">
+              <a data-goatcounter-click="email-contact" href="mailto:ritvikjoshi97@gmail.com" className="btn btn-invert">
                 <Mail size={15} /> ritvikjoshi97@gmail.com
               </a>
-              <a href="https://linkedin.com/in/ritvik-joshi-327508ba" target="_blank" rel="noopener noreferrer"
+              <a data-goatcounter-click="linkedin-contact" href="https://linkedin.com/in/ritvik-joshi-327508ba" target="_blank" rel="noopener noreferrer"
                 className="btn" style={{ background: 'rgba(255,255,255,0.12)', color: '#fff', borderColor: 'rgba(255,255,255,0.4)' }}>
                 <Linkedin size={15} /> LinkedIn
               </a>
-              <a href="https://github.com/RitvikJoshi97" target="_blank" rel="noopener noreferrer"
+              <a data-goatcounter-click="github-contact" href="https://github.com/RitvikJoshi97" target="_blank" rel="noopener noreferrer"
                 className="btn" style={{ background: 'rgba(255,255,255,0.12)', color: '#fff', borderColor: 'rgba(255,255,255,0.4)' }}>
                 <Github size={15} /> GitHub
               </a>
@@ -1241,7 +1241,7 @@ function Footer() {
     <footer className="py-8 px-5 sm:px-8 text-center text-xs"
       style={{ color: C.label3, borderTop: `1.5px solid ${C.sep}` }}>
       © {new Date().getFullYear()} Ritvik Joshi &nbsp;·&nbsp;
-      <a href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer"
+      <a data-goatcounter-click="fasterfoods-footer" href="https://fasterfoods.co.uk" target="_blank" rel="noopener noreferrer"
         className="hover:underline" style={{ color: C.forest }}>fasterfoods.co.uk</a>
       &nbsp;·&nbsp; built with too many tiny demos
     </footer>
