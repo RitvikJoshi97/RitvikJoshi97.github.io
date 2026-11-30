@@ -325,19 +325,23 @@ function Hero() {
 // ─── Stats strip ──────────────────────────────────────────────────────────────
 
 const STATS: { value: number; prefix?: string; suffix?: string; decimals?: number; label: string }[] = [
-  { value: 2000, prefix: '~', label: 'active SITA developers on the Agentic Toolkit I architected' },
-  { value: 3,    prefix: '~', suffix: 'M', label: 'airport devices covered by autonomous log triage' },
-  { value: 9,    suffix: '×', label: 'faster: an Airport Management System in ~2 months, not ~1.5 years' },
-  { value: 8,    label: 'product teams I own AI & agentic work for' },
+  { value: 2000, prefix: '~', label: 'developers using the AI agent platform I architected' },
+  { value: 3,    prefix: '~', suffix: 'M', label: 'airport devices where my AI agents find and fix failures on their own' },
+  { value: 9,    suffix: '×', label: 'faster: agents I set up built an airport management system in ~2 months instead of ~1.5 years' },
+  { value: 8,    label: 'product teams I lead AI work for' },
 ]
 
 function StatsStrip() {
   return (
     <section className="px-5 sm:px-8 py-10" style={{ borderTop: `1.5px solid ${C.sep}`, borderBottom: `1.5px solid ${C.sep}` }}>
-      <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4">
+      <p className="max-w-6xl mx-auto text-xs font-bold tracking-[0.2em] uppercase mb-6" style={{ color: C.forest }}>At SITA</p>
+      <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-y-8">
         {STATS.map((s, i) => (
-          <Reveal key={s.label} delay={i * 90} className="px-4 sm:px-6 first:pl-0"
-            style={i > 0 ? { borderLeft: `1.5px solid ${C.sep}` } : undefined}>
+          // 2 columns on phones, 4 on desktop: the third stat starts a new row on phones,
+          // so it gets no divider (and no left padding) until the row is 4 wide.
+          <Reveal key={s.label} delay={i * 90}
+            className={`px-4 sm:px-6 ${i === 0 ? 'pl-0 sm:pl-0' : ''} ${i === 2 ? 'pl-0 sm:pl-0 lg:pl-6 lg:border-l-[1.5px]' : ''} ${i % 2 === 1 ? 'border-l-[1.5px]' : ''}`}
+            style={{ borderColor: C.sep }}>
             <p className="font-display font-black mb-1" style={{ color: C.forest, fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               <CountUp to={s.value} prefix={s.prefix} suffix={s.suffix} decimals={s.decimals ?? 0} />
             </p>
