@@ -249,8 +249,10 @@ function RotatingIdentity() {
 function Hero() {
   return (
     <section className="flex flex-col justify-center px-5 sm:px-8 pt-32 pb-24 min-h-screen relative">
-      <div className="max-w-6xl mx-auto w-full flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16">
-        <div className="flex-1 min-w-0">
+      {/* Phone: photo, text, then the GitHub card under the buttons.
+          Desktop: text on the left, photo with the card beneath it on the right. */}
+      <div className="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-[1fr_auto] items-center gap-y-12 lg:gap-x-16 lg:gap-y-5">
+        <div className="order-2 lg:order-none lg:col-start-1 lg:row-start-1 lg:row-span-2 min-w-0">
           <span className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] mb-8"
             style={{ color: C.label3 }}>
             <MapPin size={13} style={{ color: C.forest }} />
@@ -292,7 +294,8 @@ function Hero() {
           </div>
         </div>
 
-        <div className="shrink-0 flex flex-col items-center gap-5" style={{ width: 'clamp(16rem, 30vw, 26rem)' }}>
+        <div className="order-1 lg:order-none lg:col-start-2 lg:row-start-1 lg:self-end justify-self-center"
+          style={{ width: 'clamp(16rem, 30vw, 26rem)' }}>
           <div className="relative w-full rounded-full overflow-hidden" style={{ aspectRatio: '1 / 1' }}>
             <Image
               src="/Rectangle.png"
@@ -304,6 +307,9 @@ function Hero() {
               priority
             />
           </div>
+        </div>
+
+        <div className="order-3 lg:order-none lg:col-start-2 lg:row-start-2 lg:self-start w-full max-w-md lg:max-w-none lg:w-[clamp(16rem,30vw,26rem)]">
           <GitHubContributions />
         </div>
       </div>
